@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { motion, AnimatePresence } from 'motion/react';
-import { Star, ChevronDown, Camera, Heart, ArrowRight } from 'lucide-react';
+import { ChevronDown, Camera, Heart, ArrowRight } from 'lucide-react';
 import { FloatingBlobs, FloatingHearts, WaveDivider } from '@/components/Decorations';
 import { cakeImages } from '@/lib/cakeImages';
 import CakeOrderForm from '@/components/CakeOrderForm';
@@ -83,19 +83,34 @@ const steps = [
 
 const testimonials = [
   {
-    quote: 'The cake was absolutely stunning and tasted even better! Shreya truly outdid herself.',
-    name: 'Sarah M.',
-    occasion: 'Birthday Celebration',
-  },
-  {
-    quote: 'Our wedding cake was a masterpiece. Every guest was amazed by both the design and flavour.',
-    name: 'Priya & Raj',
-    occasion: 'Wedding',
-  },
-  {
-    quote: 'Best cakes in Melbourne! The attention to detail and the love that goes into each creation is incredible.',
-    name: 'Emma L.',
+    quote: 'Recommended, I ordered a cake and it was perfect, including design and flavour… and customer service is also very satisfying 🫶🏻',
+    name: 'Nimra Raza',
     occasion: 'Custom Order',
+  },
+  {
+    quote: 'Great experience! From all the cake designs to flavours to detailings is amazing. You can order from any corner of the world, spontaneous and efficient response from the baker herself. A business worth trying and trusting 🫶🏼',
+    name: 'Fatima Meer',
+    occasion: 'Custom Order',
+  },
+  {
+    quote: 'Amazing experience with Baker Babe — Shreya ☺️ The customised chocolate truffle cake looked stunning and tasted even better. Rich, delicious, and perfectly made. Will definitely order from here again!',
+    name: 'Manoja Kandukuri',
+    occasion: 'Chocolate Truffle Cake',
+  },
+  {
+    quote: 'This was my first time ordering a cake in Melbourne after moving from New Zealand, and I wasn\u2019t sure who to trust. She provided many great ideas and guided me through the process. The cake was absolutely beautiful, tasted amazing, and was worth every dollar. Highly recommend!',
+    name: 'Shyamala Yedidi',
+    occasion: 'Celebration Cake',
+  },
+  {
+    quote: 'Thank you Shreya! For accommodating all my requests, also for sharing your suggestions! Super happy, the photos were a hit and I\u2019m sure as hell coming back for more! 💜💜',
+    name: 'Sush Kat',
+    occasion: 'Custom Order',
+  },
+  {
+    quote: 'We are beyond happy and absolutely loved the cake we ordered for our son\u2019s 5th birthday! The Hot Wheels theme was a complete hit with the kids — and it was one of the most delicious gluten-free cakes we\u2019ve had. Highly recommend for allergy-free cakes that are both safe and absolutely stunning!',
+    name: 'Aakriti Kataria',
+    occasion: 'Gluten-Free Birthday Cake',
   },
 ];
 
@@ -435,35 +450,56 @@ export default function Home() {
       >
         <FloatingBlobs />
         <div className="max-w-7xl mx-auto px-4 relative z-10">
-          <p className="text-baker-pink text-sm tracking-wider uppercase text-center font-semibold">
-            · WHAT PEOPLE SAY ·
-          </p>
-          <h2 className="font-playfair text-4xl font-bold text-center mt-3">
-            Sweet Words From Our Customers
+          {/* Header */}
+          <div className="flex items-center justify-center gap-3 mb-2">
+            <span className="w-8 h-px bg-baker-pink/40" />
+            <p className="text-baker-pink text-sm tracking-wider uppercase font-semibold">
+              Kind Words
+            </p>
+            <span className="w-8 h-px bg-baker-pink/40" />
+          </div>
+          <h2 className="font-playfair text-4xl lg:text-5xl font-bold text-center mt-3">
+            What Our Customers Say
           </h2>
+          <p className="text-gray-500 text-center mt-4 max-w-lg mx-auto">
+            Real stories from people who&apos;ve experienced the quality, care and
+            passion behind every bake.
+          </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
-            {testimonials.map((t) => (
-              <div
-                key={t.name}
-                className="bg-white rounded-2xl p-8 shadow-sm"
-              >
-                {/* Stars */}
-                <div className="flex gap-1">
-                  {[...Array(5)].map((_, i) => (
-                    <Star
-                      key={i}
-                      className="fill-yellow-400 text-yellow-400 size-4"
-                    />
-                  ))}
+          {/* Carousel */}
+          <div className="relative mt-14">
+            <div
+              className="flex gap-6 overflow-x-auto scrollbar-none scroll-smooth snap-x snap-mandatory pb-4"
+              style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+            >
+              {testimonials.map((t) => (
+                <div
+                  key={t.name}
+                  className="bg-white rounded-2xl p-8 sm:p-10 shadow-sm snap-start shrink-0 w-[calc(100vw-2rem)] sm:w-[320px] flex flex-col"
+                >
+                  {/* Quote mark */}
+                  <span className="font-playfair text-4xl text-baker-pink/30 leading-none block">&ldquo;</span>
+
+                  <p className="text-gray-600 text-sm leading-relaxed mt-2 flex-1">
+                    &ldquo;{t.quote}&rdquo;
+                  </p>
+
+                  {/* Divider */}
+                  <div className="w-8 h-px bg-baker-pink/30 my-5" />
+
+                  {/* Name & occasion — pinned to bottom */}
+                  <p className="font-semibold text-baker-dark">{t.name}</p>
+                  <p className="text-xs tracking-wider text-gray-400 uppercase mt-0.5">{t.occasion}</p>
                 </div>
-                <p className="text-gray-600 text-sm italic mt-4">
-                  &ldquo;{t.quote}&rdquo;
-                </p>
-                <p className="font-semibold mt-4">{t.name}</p>
-                <p className="text-xs text-gray-400">{t.occasion}</p>
-              </div>
-            ))}
+              ))}
+            </div>
+
+            {/* Heart divider */}
+            <div className="flex items-center justify-center gap-3 mt-8">
+              <span className="w-12 h-px bg-baker-pink/20" />
+              <Heart size={14} className="text-baker-pink/40" />
+              <span className="w-12 h-px bg-baker-pink/20" />
+            </div>
           </div>
         </div>
       </motion.section>

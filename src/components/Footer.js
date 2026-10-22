@@ -14,12 +14,12 @@ const quickLinks = [
 ]
 
 const cakeLinks = [
-  { label: 'Birthday Cakes', href: '/menu' },
-  { label: 'Wedding Cakes', href: '/menu' },
-  { label: 'Custom Cakes', href: '/menu' },
-  { label: 'Party Cakes', href: '/menu' },
-  { label: 'Festive Cakes', href: '/menu' },
-  { label: 'Event Cakes', href: '/menu' },
+  { label: 'Birthday Cakes', href: '/gallery?category=birthday' },
+  { label: 'Wedding Cakes', href: '/gallery?category=wedding' },
+  { label: 'Custom Cakes', href: '/gallery?category=custom' },
+  { label: 'Baby Shower Cakes', href: '/gallery?category=baby-shower' },
+  { label: 'Festive Cakes', href: '/gallery?category=festive' },
+  { label: 'Event Cakes', href: '/gallery?category=corporate' },
 ]
 
 const bottomNavLinks = [
