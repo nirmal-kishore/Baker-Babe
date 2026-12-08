@@ -158,7 +158,7 @@ export default function Home() {
       >
         {/* Desktop-only full-bleed banner background (overlay layout) */}
         <Image
-          src="/hero-cake-bg2.png"
+          src="/hero-cake-bg2.webp"
           alt=""
           fill
           sizes="100vw"

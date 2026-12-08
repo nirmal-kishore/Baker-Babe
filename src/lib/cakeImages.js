@@ -4,8 +4,8 @@
 export const cakeImages = {
   birthday: [
     '/cakes/birthday/baker-babe-cleaned-001.jpg',
-    '/cakes/birthday/baker-babe-cleaned-004.jpg',
-    '/cakes/birthday/baker-babe-cleaned-005.jpg',
+    '/cakes/birthday/gallery-09-dog-30th-birthday.webp',
+    '/cakes/birthday/gallery-17-money-tap-birthday.webp',
     '/cakes/birthday/baker-babe-cleaned-006.jpg',
     '/cakes/birthday/baker-babe-cleaned-007.jpg',
     '/cakes/birthday/baker-babe-cleaned-012.jpg',
@@ -28,7 +28,8 @@ export const cakeImages = {
   custom: [
     '/cakes/custom/custom-barbie.jpg',
     '/cakes/custom/custom-princess-sia.jpg',
-    '/cakes/custom/baker-babe-cleaned-002.jpg',
+    '/cakes/custom/gallery-18-princess-castle.webp',
+    '/cakes/custom/gallery-21-moana-birthday.webp',
     '/cakes/custom/baker-babe-cleaned-013.jpg',
     '/cakes/custom/baker-babe-cleaned-018.jpg',
     '/cakes/custom/baker-babe-cleaned-029.jpg',
@@ -47,16 +48,16 @@ export const cakeImages = {
   ],
   wedding: [
     '/cakes/wedding/baker-babe-cleaned-021.jpg',
-    '/cakes/wedding/baker-babe-cleaned-033.jpg',
-    '/cakes/wedding/baker-babe-cleaned-038.jpg',
+    '/cakes/wedding/slot-11_r4-c2_wedding-engagement_jivan-priyanka-engagement-cake.webp',
+    '/cakes/wedding/gallery-19-white-orchid-celebration.webp',
     '/cakes/wedding/baker-babe-cleaned-055.jpg',
     '/cakes/wedding/baker-babe-cleaned-024.jpg',
     '/cakes/wedding/baker-babe-cleaned-026.jpg',
   ],
   'baby-shower': [
-    '/cakes/baby-shower/baby-shower-oh-baby.jpg',
+    '/cakes/baby-shower/slot-04_r2-c1_baby-shower_green-baby-cake.webp',
     '/cakes/baby-shower/baker-babe-cleaned-010.jpg',
-    '/cakes/baby-shower/baker-babe-cleaned-016.jpg',
+    '/cakes/baby-shower/gallery-20-hello-world-baby-shower.webp',
     '/cakes/baby-shower/baker-babe-cleaned-023.jpg',
     '/cakes/baby-shower/baker-babe-cleaned-025.jpg',
     '/cakes/baby-shower/baker-babe-cleaned-044.jpg',
@@ -65,7 +66,6 @@ export const cakeImages = {
   corporate: [
     '/cakes/corporate/baker-babe-cleaned-003.jpg',
     '/cakes/corporate/baker-babe-cleaned-031.jpg',
-    '/cakes/corporate/baker-babe-cleaned-032.jpg',
     '/cakes/corporate/baker-babe-cleaned-043.jpg',
     '/cakes/corporate/baker-babe-cleaned-064.jpg',
     '/cakes/corporate/baker-babe-cleaned-065.jpg',
@@ -87,7 +87,7 @@ export const cakeImages = {
   ],
   minicakes: [
     '/cakes/minicakes/minicake-01.jpg',
-    '/cakes/minicakes/minicake-02.jpg',
+    '/cakes/minicakes/slot-16_r6-c1_mini-cakes_purple-floral-manpreet-cake.webp',
     '/cakes/minicakes/minicake-03.jpg',
     '/cakes/minicakes/minicake-04.jpg',
   ],

@@ -275,7 +275,7 @@ export default function Footer() {
 
         {/* ── Design credit ── */}
         <p className="text-xs text-gray-400 text-center mt-2">
-          Designed by <span className="font-semibold text-baker-pink">Mureta</span>
+          Designed by <a href="https://mureta.co/" target="_blank" rel="noopener noreferrer" className="font-semibold text-baker-pink hover:underline">Mureta</a>
         </p>
       </div>
     </footer>
